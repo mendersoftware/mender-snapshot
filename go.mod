@@ -1,17 +1,17 @@
 module github.com/mendersoftware/mender-snapshot
 
-go 1.22
+go 1.26.0
 
 require (
 	github.com/creack/pty v1.1.24
 	github.com/mendersoftware/progressbar v0.0.4
 	github.com/pkg/errors v0.9.1
-	github.com/sirupsen/logrus v1.9.4
+	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
 	github.com/ungerik/go-sysfs v0.0.0-20210209091351-68e6f4d6bff9
 	github.com/urfave/cli/v2 v2.27.7
-	golang.org/x/sys v0.30.0
-	golang.org/x/term v0.29.0
+	golang.org/x/sys v0.50.0
+	golang.org/x/term v0.48.0
 )
 
 require (
